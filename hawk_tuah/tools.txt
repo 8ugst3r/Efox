@@ -1,0 +1,2 @@
+sudo apt install hcxtools
+hcxpcapngtool -o output.hc22000 input.cap

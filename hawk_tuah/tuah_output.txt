@@ -164,3 +164,59 @@ Status...........: Exhausted
 Guess.Base.......: File (/media/user/lightsaber/wordlists/091_10dig10miluplow3.txt)
 Status...........: Exhausted
 Guess.Base.......: File (/media/user/lightsaber/wordlists/092_10dig10miluplow4.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/001_cracked.txt.gz)
+Status...........: Running
+Guess.Base.......: File (/mnt/vms/wordlists/002_rockyou.zip)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/002_rockyou.zip)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/003_probable_wpa.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/004_czech.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/005_most_used_passwords.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/006_bt4_passwords.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/007_names.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/008_facebook_phished.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/008_hotmail.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/009_hugedb.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/010_Words.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/011_davajj_ultimate_wordlist.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/012_argon-outher.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/013_english.txt)
+Status...........: Running
+Guess.Base.......: File (/mnt/vms/wordlists/014_oCustom-WPA.txt)
+Status...........: Running
+Guess.Base.......: File (/mnt/vms/wordlists/014_oCustom-WPA.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/014_oCustom-WPA.txt)
+Status...........: Running
+Guess.Base.......: File (/mnt/vms/wordlists/015_Some_passw_12.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/015_Some_passw_12.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/016_Some_passw_18.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/017_Some_passw_21.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/018_Some_passw_23.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/019_Some_passw_24.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/020_Some_passw_25.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/021_Some_passw_26.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/022_Some_passw_27.txt)
+Status...........: Exhausted
+Guess.Base.......: File (/mnt/vms/wordlists/023_Some_passw_28.txt)
